@@ -59,12 +59,12 @@ Your task is to implement both PCA and K-Means clustering completely from scratc
 
 ```
 YourRepoName/
-├── Task_ML/
-│ ├── Linear_Regression/
-│ │ ├── linear_regression.ipynb
-│ │
+├── Task_5/
 │ ├── Logistic_Regression/
-│ │ ├── logistic_regression.ipynb
+│ │ ├── Loggistic_regression.ipynb
+│ │
+│ ├── K-Means/
+│ │ ├── K-Means.ipynb
 
 ```
 ---
