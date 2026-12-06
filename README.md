@@ -29,18 +29,28 @@ Your task is to build a binary Logistic Regression model from scratch to predict
 
 ---
 
+---
+## 🧠 Task 2: Unsupervised Learning (K-Means & PCA)  
+
+### 🎯 Objective  
+
+Segment credit card customers based on their spending habits, repayment behavior, cash advance usage, and credit utilization using K-Means Clustering and Principal Component Analysis (PCA).
+
+You are given the **CC GENERAL.csv** dataset, which contains financial and transaction activity for approximately 9,000 customers—including balance, purchase frequencies, cash advances, credit limits, payments, and tenure.  
+Your task is to implement both PCA and K-Means clustering completely from scratch to reduce dimensionality, determine the optimal number of clusters, and profile distinct customer segments.
+
+---
+
 ### 📋 Tasks & Requirements
 
 1. Load the dataset and perform exploratory data analysis.
-2. Handle missing values and encode categorical variables.
-3. Identify the independent variables and the target variable (`y`).
-4. Split the dataset into training and testing sets in an 80:20 ratio.
-5. Standardize the numerical features.
-6. Implement logistic regression completely from scratch (do not use `sklearn`).
-7. Plot the cost function against the number of iterations.
-8. Investigate the effect of different learning rates on model convergence.
+2. Identify and handle missing values, and remove irrelevant attributes such as `CUST_ID`.
+3. Implement PCA from scratch for dimensionality reduction and apply K-Means on the PCA-transformed dataset.
+4. Implement K-Means clustering entirely from scratch using financial and transaction-related attributes.
+5. Determine the optimal number of clusters using the Elbow Method.
+6. Interpret each cluster by identifying customer types based on their financial and transaction behavior (e.g., high spenders, low-activity customers, cash-advance-dependent customers, frequent purchasers, and customers with consistent full repayments).
 
-> **Restriction:** Do not use any built-in logistic regression functions (such as `sklearn`) except for the final comparison.
+> **Restriction:** Do not use built-in clustering or dimensionality reduction libraries (such as `sklearn.cluster.KMeans` or `sklearn.decomposition.PCA`) for the core implementation[cite: 2, 3].
 
 ---
 
