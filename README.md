@@ -9,7 +9,7 @@
 
 # 📄 Task Description  
 
-- [First_years_Task Pdf](TASK-5/Task5.pdf) → Contains questions regarding Logistic Regression, k-means,SVM and PCA.
+- [First_years_Task Pdf](Task5.pdf) → Contains questions regarding Logistic Regression, k-means,SVM and PCA.
 
 For this task, you will practice implementing Machine Learning algorithms from scratch using **NumPy**,
 loading and preprocessing data using **Pandas**, and visualizing results using **Matplotlib**.
