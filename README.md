@@ -54,6 +54,12 @@ Your task is to implement both PCA and K-Means clustering completely from scratc
 
 ---
 
+---
+## Datasets
+
+- [logistic regression](datasets/bank-full.csv) → Bank Marketing dataset
+- [K-means Clustering and PCA](datasets/CC%20GENERAL.csv) → CC GENERAL.csv
+
 
 ## 🛠️ Folder Structure  
 
@@ -77,7 +83,7 @@ YourRepoName/
 ## 📚 Learning Resources  
 
 * [Machine Learning Playlist](https://www.youtube.com/watch?v=vStJoetOxJg&list=PLkDaE6sCZn6FNC6YRfRQc_FbeQrF8BwGI) 
-* [Logistic Resression](https://www.youtube.com/watch?v=S6iuhdYsGC8&t)
+* [Logistic Regression](https://www.youtube.com/watch?v=S6iuhdYsGC8&t)
 * [K-Means Clustering implementation](https://www.youtube.com/watch?v=5w5iUbTlpMQ&)
 * [PCA implementation](https://www.youtube.com/watch?v=Rjr62b_h7S4)
 * [NumPy Documentation](https://numpy.org/doc/)  
@@ -86,5 +92,5 @@ YourRepoName/
 
 ---
 
-📌 **Deadline:** **[31st October]**
+📌 **Deadline:** **[16th December]**
 
