@@ -1,8 +1,8 @@
-# Task4-Machine_Learning-1st-year-
+# Task 5 more machine learning
 
 
 <p align="center">
-  <img src="https://tse2.mm.bing.net/th/id/OIP.eHw1op1IxpRJ9g5ylzIncQHaEH?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Machine Learning Logo" width="500"/>
+  <img src="https://miro.medium.com/v2/resize:fit:1100/format:webp/1*J82NuhOBp0yCOkU3J5Q_Jw.png" alt="Machine Learning Logo" width="500"/>
 </p>
 
 ---
@@ -14,7 +14,7 @@
 For this task, you will practice implementing Machine Learning algorithms from scratch using **NumPy**,
 loading and preprocessing data using **Pandas**, and visualizing results using **Matplotlib**.
 
-You are required to complete two sub-tasks — **Logistic Regression** and **K-means clustering with PCA**.
+You are required to complete two sub-tasks — **Logistic Regression** and **K-Means clustering with PCA**.
 
 
 
@@ -77,6 +77,9 @@ YourRepoName/
 ## 📚 Learning Resources  
 
 * [Machine Learning Playlist](https://www.youtube.com/watch?v=vStJoetOxJg&list=PLkDaE6sCZn6FNC6YRfRQc_FbeQrF8BwGI) 
+* [Logistic Resression](https://www.youtube.com/watch?v=S6iuhdYsGC8&t)
+* [K-Means Clustering implementation](https://www.youtube.com/watch?v=5w5iUbTlpMQ&)
+* [PCA implementation](https://www.youtube.com/watch?v=Rjr62b_h7S4)
 * [NumPy Documentation](https://numpy.org/doc/)  
 * [Matplotlib Documentation](https://matplotlib.org/stable/users/index.html)
 * [Pandas Documentation](https://pandas.pydata.org/docs/) 
